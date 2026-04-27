@@ -1,0 +1,29 @@
+{
+  "bookings": [],
+  "reviews": [],
+  "posts": [
+    {
+      "id": 1,
+      "title": "10 Hidden Gems in Europe You Must Visit",
+      "date": "April 20, 2026",
+      "excerpt": "Discover lesser-known destinations that offer authentic experiences away from the typical tourist crowds...",
+      "content": "Explore hidden villages, off-the-beaten-path cities, and unique travel experiences across Europe."
+    },
+    {
+      "id": 2,
+      "title": "Budget Travel Guide: How to Save 50% on Your Next Trip",
+      "date": "April 18, 2026",
+      "excerpt": "Learn practical tips and tricks for traveling on a budget without compromising on experience...",
+      "content": "Use smart booking, local transport, and insider travel hacks to keep expenses low and experience high."
+    },
+    {
+      "id": 3,
+      "title": "Best Time to Visit Popular Destinations",
+      "date": "April 15, 2026",
+      "excerpt": "Planning matters! Find out the best seasons to visit different destinations for optimal experiences...",
+      "content": "Choose the right month for weather, events, and crowds so every trip arrives at its peak."
+    }
+  ],
+  "users": [],
+  "sessions": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "rammyglobal-travels",
+  "version": "1.0.0",
+  "description": "RAMMYGLOBAL TRAVELS website with backend API and booking integration",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.1.4",
+    "express": "^4.18.4",
+    "stripe": "^13.10.0"
+  }
+}
